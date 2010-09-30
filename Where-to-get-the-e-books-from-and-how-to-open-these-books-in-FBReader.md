@@ -1,5 +1,0 @@
-1. [[FBReaderJ books directory]]
-2. [[How to open a book from another location]]
-3. [[How to open a book that was opened recently]]
-4. [[Network library]]
-5. [[Open a book link from a browser]]
