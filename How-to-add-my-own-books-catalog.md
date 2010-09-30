@@ -1,3 +1,5 @@
+[[Main FBReaderJ Wiki Page|main]]       [[FBReaderJ user's guide]]
+
 ### Which catalogs could be added into FBReaderJ network library?
 
 FBReaderJ can browse OPDS catalogs. If your preferred e-library provides such catalog, you can add them into FBReaderJ network library.
