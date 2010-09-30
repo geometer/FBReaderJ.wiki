@@ -1,4 +1,4 @@
-[[Main FBReaderJ Wiki Page|main]]       [[FBReaderJ user's guide]]
+[[Home FBReaderJ Wiki Page|Home]]&nbsp;&nbsp;&nbsp;&nbsp;[[FBReaderJ user's guide]]
 
 ### Which catalogs could be added into FBReaderJ network library?
 
