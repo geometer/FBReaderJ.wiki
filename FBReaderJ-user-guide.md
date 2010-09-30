@@ -1,5 +1,5 @@
 1. [[E-book formats: what FBReaderJ reads and what it doesn't read]]
-2. [[Where to get e-books from]]
+2. [[Where to get the e-books from]]
 3. [[How to scroll pages in FBReaderJ]]
 4. [[How to navigate over the book text in FBReaderJ]]
 5. [[Look and feel settings]]
