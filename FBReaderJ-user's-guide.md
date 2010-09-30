@@ -5,8 +5,8 @@
     * [[How to open a book that was opened recently]]
     * Network library
         * [[How to browse existing catalogs]]
-        * How to search books in existing catalogs
-        * How to add my own books catalog
+        * [[How to search books in existing catalogs]]
+        * [[How to add my own books catalog]]
     * [[Open a book link from a browser]]
 * How to scroll pages in FBReaderJ
 * How to navigate over the book text in FBReaderJ
