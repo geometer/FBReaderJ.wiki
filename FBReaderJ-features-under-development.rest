@@ -1,8 +1,35 @@
 This is a page for people who want to make fbreader patches. Please, list here the features you plan to work on, in chronological order:
 
-matm: 
+matm
+====
 
 1. Remove the "Rotate screen" option from the contextual menu. Replace it with a new pref for orientation locking which will be saved in the preferences dialog.
-2. Adjusting screen brightness by sliding the finger vertically
-3. Add information about application's version and authors in the preferences ("What's new?" and "Licence" entries *would be nice too*)
+2. Adjusting screen brightness by sliding the finger vertically.
+3. Add information about application's version and authors in the preferences ("What's new?" and "Licence" entries *would be nice too*).
+
+ury0005
+======
+Under development:
+
+1. Automatic text scrolling (looks like ZLTextView will be seriously reworked to use lines caching instead of pages caching).
+
+Already implemented [[FBReader.apk|http://4pda.ru/forum/dl/post/629657/FBReader.apk]] (waiting for commit):
+
+1. Footer with progress bar, pages, battery and clocks.
+
+2. Customize hardware button actions.
+
+3. Copy text of the book.
+
+4. Word translation over ColorDict.
+
+5. Tap Zones.
+
+6. Context menu by screen tap.
+
+7. You can simultaneously use tap and flip scroll.
+
+8. Link fires only after tap is finished.
+
+9. Slightly reworked display orientation.
 
