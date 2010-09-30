@@ -2,6 +2,6 @@ Here is a list of FBReaderJ requests that are most popular
 
 * Plain text format support
 * MS Doc format support
-* Dropbox integration
+* Dropbox integration (to store/share books over the web)
 * Customizable tap zones
-* Autoscrolling
+* Autoscrolling (automatic smooth scrolling)
