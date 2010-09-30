@@ -1,4 +1,4 @@
-[[Up|FBReaderJ users guide]]
+[[Up|FBReaderJ user's guide]]
 
 1. How to browse existing catalogs
 2. How to search books in existing catalogs
