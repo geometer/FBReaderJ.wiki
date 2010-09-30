@@ -8,8 +8,13 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 
 ### How to add an OPDS catalog to FBReaderJ network library?
 
+// TODO: write a text
+
 ### Known OPDS sources
+
+// TODO: write a text
 
 ### How can I create my own OPDS catalog?
 
+// TODO: write a text
 [[Calibre]]
