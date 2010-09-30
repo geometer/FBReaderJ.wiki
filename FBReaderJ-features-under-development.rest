@@ -14,7 +14,7 @@ Under development:
 
 Already implemented [[FBReader.apk|http://4pda.ru/forum/dl/post/629657/FBReader.apk]] (waiting for commit):
 
-1. Footer with progress bar, pages, battery and clocks.
+1. Footer with progress bar, pages, battery and clocks (in my fork).
 
 2. Customize hardware button actions.
 
@@ -26,9 +26,9 @@ Already implemented [[FBReader.apk|http://4pda.ru/forum/dl/post/629657/FBReader.
 
 6. Context menu by screen tap.
 
-7. You can simultaneously use tap and flip scroll.
+7. You can simultaneously use tap and flip scroll (in my fork).
 
-8. Link fires only after tap is finished.
+8. Link fires only after tap is finished (in my fork).
 
 9. Slightly reworked display orientation.
 
