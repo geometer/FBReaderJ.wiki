@@ -1,1 +1,3 @@
-Welcome to the FBReaderJ wiki!
+Table of contents:
+
+[[FBReaderJ features under development]]
