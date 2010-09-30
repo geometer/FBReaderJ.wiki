@@ -1,3 +1,6 @@
+test
+----
+
 This is a page for people who want to make fbreader patches. Please, list here the features you plan to work on, in chronological order:
 
 matm
@@ -9,6 +12,7 @@ matm
 
 ury0005
 -------
+
 Under development:
 
 1. Automatic text scrolling (looks like ZLTextView will be seriously reworked to use lines caching instead of pages caching).
