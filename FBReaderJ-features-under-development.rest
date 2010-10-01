@@ -4,6 +4,9 @@ This is a page for people who want to make fbreader patches. Please, list here t
 
 1. Remove the "Rotate screen" option from the contextual menu. Replace it with a new pref for orientation locking which will be saved in the preferences dialog.
 2. Adjusting screen brightness by sliding the finger vertically.
+
+ury0005: I have planes to do it by horizontal flip over footer (flip over text view can be used for pages slide). But if footer is disabled, brightness option will be disabled also (sad). Also I have idea to implement special tap zones for pages flip and brightness configure, but it is only bare idea, I have no idea how to implement it today.
+
 3. Add information about application's version and authors in the preferences ("What's new?" and "Licence" entries *would be nice too*).
 
 **ury0005**
