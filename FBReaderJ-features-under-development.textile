@@ -14,27 +14,4 @@ h3. matm
 
 h3. ury0005
 
-Under development:
-
-1. Automatic text scrolling (looks like ZLTextView will be seriously reworked to use lines caching instead of pages caching).
-
-Already implemented [[FBReader.apk|http://4pda.ru/forum/dl/post/629657/FBReader.apk]] (waiting for commit):
-
-1. Footer with progress bar, pages, battery and clocks (in my fork).
-
-2. Customize hardware button actions.
-
-3. Copy text of the book.
-
-4. Word translation over ColorDict.
-
-5. Tap Zones.
-
-6. Context menu by screen tap.
-
-7. You can simultaneously use tap and flip scroll (in my fork).
-
-8. Link fires only after tap is finished (in my fork).
-
-9. Slightly reworked display orientation.
-
+My features under development are listed as [[issues|http://github.com/ury0005/FBReaderJ/issues]] ([[legend|http://github.com/ury0005/FBReaderJ/wiki/Issues-rules]]). You can discus those features in comments.
