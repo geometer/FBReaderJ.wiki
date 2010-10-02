@@ -26,6 +26,8 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 
 * Shucang (books in Chinese): [[http://www.shucang.com/s/index.php]]
 
+* WolneLektury.pl (books in Polish): [[http://www.wolnelektury.pl/opds/]]
+
 **More catalogs:**
 
 * Russian books: [[http://www.epubbooks.ru/index.xml]]
@@ -33,8 +35,6 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 * BooksOnBoard: [[http://www.booksonboard.com/xml/catalog.atom]]
 
 * Project Gutenberg: [[http://m.gutenberg.org/]] (returns HTML or OPDS depending on user-agent)
-
-* WolneLektury.pl (books in Polish): [[http://www.wolnelektury.pl/opds/]]
 
 ### How can I create my own OPDS catalog?
 
