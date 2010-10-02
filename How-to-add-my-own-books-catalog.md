@@ -15,17 +15,17 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 ### Known OPDS sources
 
 **Already in FBReaderJ newtork library:**
-  Feedbooks: [[http://www.feedbooks.com/catalog.atom]]
-  Smashwords: [[http://smashwords.com/atom]]
-  Manybooks: [[http://manybooks.net/opds/]]
-  Litres (books in Russian): [[http://data.fbreader.org/catalogs/litres/index.php]]
-  Shucang (books in Chinese): [[http://www.shucang.com/s/index.php]]
+* Feedbooks: [[http://www.feedbooks.com/catalog.atom]]
+* Smashwords: [[http://smashwords.com/atom]]
+* Manybooks: [[http://manybooks.net/opds/]]
+* Litres (books in Russian): [[http://data.fbreader.org/catalogs/litres/index.php]]
+* Shucang (books in Chinese): [[http://www.shucang.com/s/index.php]]
 
 **More catalogs:**
-  Russian books: [[http://www.epubbooks.ru/index.xml]]
-  BooksOnBoard: [[http://www.booksonboard.com/xml/catalog.atom]]
-  Project Gutenberg: [[http://m.gutenberg.org/]] (returns HTML or OPDS depending on user-agent)
-  WolneLektury.pl (books in Polish): [[http://www.wolnelektury.pl/opds/]]
+* Russian books: [[http://www.epubbooks.ru/index.xml]]
+* BooksOnBoard: [[http://www.booksonboard.com/xml/catalog.atom]]
+* Project Gutenberg: [[http://m.gutenberg.org/]] (returns HTML or OPDS depending on user-agent)
+* WolneLektury.pl (books in Polish): [[http://www.wolnelektury.pl/opds/]]
 
 ### How can I create my own OPDS catalog?
 
