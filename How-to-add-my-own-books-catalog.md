@@ -36,6 +36,8 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 
 * Project Gutenberg: [[http://m.gutenberg.org/]] (returns HTML or OPDS depending on user-agent)
 
+* Ebooks libres et gratuits (books in Spanish) [[feed://www.ebooksgratuits.com/opds/]]
+
 ### How can I create my own OPDS catalog?
 
 // TODO: write a text
