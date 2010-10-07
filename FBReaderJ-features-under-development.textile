@@ -8,7 +8,7 @@ h3. ury0005
 
 My features under development are listed as [[issues|http://github.com/ury0005/FBReaderJ/issues]] ([[legend|http://github.com/ury0005/FBReaderJ/wiki/Issues-rules]]). You can discus those features in comments.
 
-Try [[FBReaderJ+|http://github.com/ury0005/FBReaderJ/wiki/Fbreaderj+]] if you want to try my changes.
+Go to [[FBReaderJ+|http://github.com/ury0005/FBReaderJ/wiki/Fbreaderj+]] if you want to try my changes.
 
 h3. skullkey
 
