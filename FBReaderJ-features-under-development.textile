@@ -8,6 +8,8 @@ h3. ury0005
 
 My features under development are listed as [[issues|http://github.com/ury0005/FBReaderJ/issues]] ([[legend|http://github.com/ury0005/FBReaderJ/wiki/Issues-rules]]). You can discus those features in comments.
 
+Try [[FBReaderJ+|http://github.com/ury0005/FBReaderJ/wiki/Fbreaderj+]] if you want to try my changes.
+
 h3. skullkey
 
 I've implemented text-to-speech using Android Text-to-Speech Engine on verion 0.6.6, busy converting and testing on latest version.
