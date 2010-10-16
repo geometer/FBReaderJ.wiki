@@ -8,3 +8,4 @@ Here is a list of FBReaderJ requests that are most popular
 * Better font support: external fonts, embedded fonts in epubs
 * Improve library loading performance (See also [[Large FBReaderJ changes planned for future]])
 * Open file dialog
+* Brightness control like the one in Aldiko
