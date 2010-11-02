@@ -42,6 +42,6 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 
 // TODO: write a text
 
-* using [[Calibre]]: http://dearauthor.com/wordpress/2010/02/14/create-your-own-cloud-of-ebooks-with-calibre-calibre-opds-dropbox/ and https://launchpad.net/calibre2opds
+* using [[Calibre]]: [http://dearauthor.com/wordpress/2010/02/14/create-your-own-cloud-of-ebooks-with-calibre-calibre-opds-dropbox/ own ebook cloud] using [https://launchpad.net/calibre2opds calibre2opds]
 
-* using python:  [[http://github.com/internetarchive/bookserver|Internet Archive Bookserver]]
+* using python:  [http://github.com/internetarchive/bookserver Internet Archive Bookserver]
