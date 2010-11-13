@@ -12,4 +12,4 @@ Go to [[FBReaderJ+|http://github.com/ury0005/FBReaderJ/wiki/Fbreaderj+]] if you 
 
 h3. skullkey
 
-I've implemented text-to-speech using Android Text-to-Speech Engine on verion 0.6.6, busy converting and testing on latest version.
+Text-to-speech using Android Text-to-Speech Engine committed - waiting for code review.  I am using this version on a daily basis as part of my commute and makes the journey much shorter.  A binary version (apk file) is available for testing and comments from [[here|http://www.skullkey.co.za/files-1/FBReader.apk?attredirects=0]]
