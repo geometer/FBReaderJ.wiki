@@ -7,4 +7,4 @@ Here is a list of FBReaderJ requests that are most popular
 * Autoscrolling (automatic smooth scrolling)
 * Better font support: (DONE) external fonts, embedded fonts in epubs
 * Improve library loading performance (See also [[Large FBReaderJ changes planned for future]])
-* (Done) Open file dialog
+* (DONE) Open file dialog
