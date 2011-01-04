@@ -5,6 +5,6 @@ Here is a list of FBReaderJ requests that are most popular
 * Dropbox integration (to store/share books over the web)
 * Customizable tap zones
 * Autoscrolling (automatic smooth scrolling)
-* Better font support: external fonts, embedded fonts in epubs
+* Better font support: (DONE) external fonts, embedded fonts in epubs
 * Improve library loading performance (See also [[Large FBReaderJ changes planned for future]])
-* Open file dialog
+* (Done) Open file dialog
