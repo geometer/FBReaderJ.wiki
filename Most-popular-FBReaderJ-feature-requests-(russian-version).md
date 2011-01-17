@@ -1,0 +1,2 @@
+
+1. Интегрировать TTS: пользуюсь сборкой http://www.skullkey.co.za/files-1/FBReader...?attredirects=0 (fbreader 0.7.6 + tts) и ежедневно оно мне читает epub`ы вполне русским языком, какие с этой версией остались проблемы, блокирующие её вливание в master branch?
