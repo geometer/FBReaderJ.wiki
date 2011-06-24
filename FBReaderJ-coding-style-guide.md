@@ -1,5 +1,5 @@
 * Naming convention
-   * All the classes, interfaces, methods and variables should be named in a CamelCaseStyle.
+   * All the classes, interfaces, methods and variables should be named in CamelCaseStyle.
    * All the constant (i.e. public static final fields) names should be written in upper case, with '_' as a word separator.
    * We prefer to use complete English words in names: ```doSomething()``` is much better than ```doSmth()``` or ```sdelatNechto()```.
    * Class and interface names should be started from an upper-case character, methods, fields and variables should be started from a lower-case character.
