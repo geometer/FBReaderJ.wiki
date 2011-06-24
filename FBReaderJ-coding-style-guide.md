@@ -32,7 +32,7 @@ class Book {
     private static ourCounter = 0;
 
     public static getCounter() {
-        return ourCounter'
+        return ourCounter;
     }
 
     public final String Title;
