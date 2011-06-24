@@ -3,8 +3,8 @@
    * All the constant (i.e. public static final fields) names should be written in upper case, with '_' as a word separator.
    * We prefer to use complete English words in names: ```doSomething()``` is much better than ```doSmth()``` or ```sdelatNechto()```.
    * Class and interface names should be started from an upper-case character, methods, fields and variables should be started from a lower-case character.
-   * All the (non-static) field names should have a prefix 'my'. (We omit this prefix and start a field name with an upper-case character for public final fields; see below.)
-   * All the static (non-constant) field names have a prefix 'our'. 
+   * All the (non-static) field names should have prefix 'my'. (We omit this prefix and start a field name with an upper-case character for public final fields; see below.)
+   * All the static (non-constant) field names have prefix 'our'. 
 
 * Formatting
    * We use tabs for indenting. In our editors a tab is visible as 4 spaces.
