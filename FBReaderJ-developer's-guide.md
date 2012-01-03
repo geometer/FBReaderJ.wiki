@@ -5,9 +5,10 @@ Before building Java sources you should have C native libraries build and ready.
 Two built libraries should be available be in:
 ```html
 \libs\armeabi\
-   libDeflatingDecompressor.so
-   libLineBreak.so
+   libDeflatingDecompressor-v2.so
+   libLineBreak-v2.so
 ```
+Depending on the NDK version you are using, it may also generate libraries for other architectures (armeabi-v7a, x86).
 
 That isn't a problem to accomplish if you are on Linux or MacOS X, but it's really an issue for Windows environment.
 
