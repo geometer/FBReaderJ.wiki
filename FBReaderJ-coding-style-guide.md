@@ -19,8 +19,8 @@
       * constants
       * static fields
       * static methods
-      * constructors
       * fields
+      * constructors
       * methods
 
 * A sample
