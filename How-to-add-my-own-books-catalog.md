@@ -22,6 +22,8 @@ The [[Open Publication Distribution System (OPDS)|http://code.google.com/p/openp
 
 * Manybooks: [[http://manybooks.net/opds/]]
 
+* eBooks@Adelaide University: [[https://ebooks.adelaide.edu.au/opds/root.xml]]
+
 * Litres (books in Russian): [[http://data.fbreader.org/catalogs/litres/index.php]]
 
 * Shucang (books in Chinese): [[http://www.shucang.com/s/index.php]]
