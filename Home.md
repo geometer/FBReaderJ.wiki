@@ -1,4 +1,4 @@
-##Table of contents:
+## Table of contents:
 
 * [[Large FBReaderJ changes planned for future]]
 * [[Most popular FBReaderJ feature requests]]
